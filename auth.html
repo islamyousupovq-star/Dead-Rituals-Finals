@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dead Rituals — Вход</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+  <main class="auth">
+    <section class="auth-card">
+      <div class="auth-title">Авторизация</div>
+      <p class="auth-sub">Войдите, чтобы открыть профиль и покупки.</p>
+
+      <form id="loginForm" class="auth-form">
+        <label class="auth-label">Логин</label>
+        <input class="auth-input" name="email" type="email" autocomplete="email" required />
+
+        <label class="auth-label">Пароль</label>
+        <input class="auth-input" name="password" type="password" autocomplete="current-password" required />
+
+        <button class="btn btn-primary" type="submit">Войти</button>
+        <a class="btn btn-secondary" href="index.html">На главную</a>
+      </form>
+
+      <div id="authError" class="auth-error" hidden></div>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

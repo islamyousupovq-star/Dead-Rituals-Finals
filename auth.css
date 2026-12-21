@@ -1,0 +1,21 @@
+.auth { min-height: 100vh; display: grid; place-items: center; padding: 90px 18px 40px; }
+.auth-card {
+  width: min(520px, 100%);
+  background: rgba(10,10,10,.55);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 16px;
+  padding: 22px;
+}
+.auth-title { font-size: 22px; font-weight: 950; letter-spacing: .06em; text-transform: uppercase; }
+.auth-sub { margin-top: 8px; color: rgba(255,255,255,.70); line-height: 1.6; font-size: 14px; }
+.auth-form { margin-top: 14px; display: grid; gap: 10px; }
+.auth-label { font-size: 12px; color: rgba(255,255,255,.70); letter-spacing: .08em; text-transform: uppercase; }
+.auth-input {
+  padding: 14px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(0,0,0,.30);
+  color: #fff;
+  outline: none;
+}
+.auth-error { margin-top: 10px; color: #ff9a9a; }

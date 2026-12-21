@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Профиль | Dead Rituals</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="stylesheet" href="profile.css"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css" />
+</head>
+<body>
+
+  
+  <aside class="sidebar fade-in-left">
+    <div class="logo">DEAD RITUALS</div>
+    
+    <nav class="nav">
+      <button class="nav-btn is-active" data-tab="overview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        Обзор
+      </button>
+      <button class="nav-btn" data-tab="shop">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+        Магазин
+      </button>
+      <button class="nav-btn" data-tab="settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+        Настройки
+      </button>
+      
+      
+      <a href="admin.html" class="nav-btn" id="btnAdmin" hidden style="text-decoration: none; color: #ff5555;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        Админ-панель
+      </a>
+    </nav>
+
+    <div class="nav-bottom">
+      <a href="index.html" class="nav-back">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        На главную
+      </a>
+    </div>
+  </aside>
+
+  <main class="content fade-in-up">
+    
+    
+    <div id="page-overview" class="page">
+      <div class="page-header">
+        <div class="header-text">
+          <h1 class="welcome-title">WELCOME BACK, <span id="userNickname">USER</span></h1>
+          <p class="welcome-sub">Продолжите своё погружение во тьму</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn-outline" onclick="logout()">Logout</button>
+        </div>
+      </div>
+
+      
+      <div class="content-grid-large">
+        
+        
+        <div class="section-box profile-large slide-in-card" style="animation-delay: 0.1s;">
+          <div class="profile-header">
+             <span>Profile Information</span>
+             
+             <div class="mini-stat">
+               <svg class="mini-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12M6 22h12M8 2v4c0 2 1.5 3.5 4 6-2.5 2.5-4 4-4 6v4m8-20v4c0 2-1.5 3.5-4 6 2.5 2.5 4 4 4 6v4"/></svg>
+               <span>Аккаунт активен</span>
+             </div>
+          </div>
+          
+          <div class="profile-main-info">
+            <div class="avatar-circle-large" id="avatarContainer">
+              <svg id="defaultAvatarSvg" viewBox="0 0 24 24" width="60" height="60" stroke="#444" stroke-width="1.5" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </div>
+            
+            <div class="profile-text-info">
+              <h3 class="profile-name-large" id="profileNameDisplay">User</h3>
+              <p class="profile-role" id="userRole">Cultist</p>
+              
+              <label class="btn-change-avatar">
+                Изменить аватар
+                <input type="file" id="avatarInput" accept="image/*" hidden>
+              </label>
+            </div>
+          </div>
+
+          <div class="profile-details-grid">
+            <div class="detail-item">
+              <span class="detail-label">Аккаунт создан</span>
+              <span class="detail-val" id="regDate">...</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Баланс</span>
+              <span class="detail-val" style="color:#ffd700"><span id="userBalance">0</span> ₽</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ID Пользователя</span>
+              <span class="detail-val" id="userId">#...</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Статус</span>
+              <span class="detail-val" style="color:#4f4">Active</span>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="section-box games-box slide-in-card" style="animation-delay: 0.2s;">
+          <h3 class="box-title">Library</h3>
+          <div id="libraryContent" class="library-container">
+             
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    
+    <div id="page-shop" class="page fade-in-up" hidden>
+      <h2 class="page-title">Dark Market</h2>
+      <p class="page-sub">Приобретите доступ к запретным знаниям.</p>
+
+      <div class="shop-grid">
+        <div class="shop-card slide-in-card">
+          <div class="shop-image">
+            <div class="shop-badge">ПОЛНАЯ ИГРА</div>
+            <img id="shopCover" class="shop-cover" src="../upload/icn/game-cover.png" alt="Обложка Dead Rituals" onerror="this.onerror=null;this.src='icon.png';">
+          </div>
+          <div class="shop-content">
+            <h3 class="shop-item-title">Dead Rituals: Полное издание</h3>
+            <p class="shop-desc">Полный доступ ко всем главам.</p>
+            <div class="shop-footer">
+              <span class="shop-price" id="shopPrice">499 ₽</span>
+              <button class="btn-buy" id="shopBuyButton" type="button" onclick="buyGame()">Купить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div id="page-settings" class="page fade-in-up" hidden>
+      <h2 class="page-title">Settings</h2>
+      
+      <div class="settings-group">
+        <div class="setting-row">
+          <div class="setting-info">
+            <h4>Email Address</h4>
+            <p id="settingsEmail">user@example.com</p>
+          </div>
+          <button class="btn-outline" onclick="changeEmail()">Change</button>
+        </div>
+        <div class="setting-row">
+          <div class="setting-info">
+            <h4>Password</h4>
+            <p>********</p>
+          </div>
+          <button class="btn-outline" onclick="changePass()">Change</button>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <h3 style="color:#ff5555; margin-bottom:15px;">Danger Zone</h3>
+        <button class="btn-danger" onclick="deleteAccount()">Delete Account</button>
+      </div>
+    </div>
+
+  </main>
+
+  
+  <div class="crop-modal" id="cropModal" hidden style="display: none;">
+    <div class="crop-container fade-in-scale">
+      <h3 class="crop-title">Настройка аватара</h3>
+      <div class="crop-area">
+        <img id="cropImage" src="" alt="To Crop" style="max-width: 100%;">
+      </div>
+      <div class="crop-actions">
+        <button class="btn-outline" id="cancelCrop">Отмена</button>
+        <button class="btn-buy" id="saveCrop">Сохранить</button>
+      </div>
+    </div>
+  </div>
+  
+  
+  <div class="modal-overlay" id="payModal" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Подтверждение покупки</h3>
+        <button class="close-btn" onclick="closePayModal()">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="pay-desc">Вы собираетесь приобрести <b>Dead Rituals: Полное издание</b>.</p>
+        <div class="pay-price-row">
+          <span>К оплате:</span>
+          <span class="pay-amount" id="payAmount">499 ₽</span>
+        </div>
+        <p class="pay-note">Вы будете перенаправлены на страницу оплаты ЮKassa.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-cancel" onclick="closePayModal()">Отмена</button>
+        <button class="btn-balance-pay" onclick="processBalancePurchase()">С баланса</button>
+        <button class="btn-confirm-pay" onclick="processPayment()">Перейти к оплате</button>
+      </div>
+    </div>
+  </div>
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+  <script src="profile.js"></script>
+</body>
+</html>

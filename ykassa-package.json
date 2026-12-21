@@ -1,0 +1,6 @@
+{
+  "name": "deadrituals-site",
+  "type": "module",
+  "dependencies": { "express": "^4.19.2" },
+  "scripts": { "start": "node ykassa/server.js" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "dead-rituals",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dark horror game site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check script.js && node --check auth.js && node --check profile/profile.js && node --check admin/admin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.4.1",
+    "express": "^4.19.2",
+    "multer": "^2.0.2",
+    "axios": "^1.6.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "shopId": "YOUR_SHOP_ID",
+  "secretKey": "YOUR_SECRET_KEY",
+  "returnUrl": "https://your-domain.ru/profile/?payment=done",
+  "currency": "RUB"
+}

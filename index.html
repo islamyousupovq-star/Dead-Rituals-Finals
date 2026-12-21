@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dead Rituals</title>
+  
+  
+  <meta name="description" content="Dead Rituals — психологический хоррор, который сотрет грань вашей реальности. Погрузитесь в мрачные ритуалы, которые испытают вашу психику на прочность. Готовы ли вы заглянуть в бездну?" />
+  <meta name="keywords" content="хоррор игра, психологический хоррор, ужасы, Dead Rituals, скачать хоррор, страшные игры, инди хоррор" />
+  
+  
+  <meta property="og:title" content="Dead Rituals | Psychological Horror" />
+  <meta property="og:description" content="Игра, которая будет трепать вам психику. Совершите ритуал, если осмелитесь." />
+  <meta property="og:type" content="website" />
+  
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header" data-header>
+    <div class="header-container">
+      <a class="brand" href="#home">
+        <span class="brand-icon" aria-hidden="true">☠</span>
+        <span class="brand-text">DEAD RITUALS</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a class="nav-link" href="#home">Главная</a>
+        <a class="nav-link" href="#enter">Об игре</a>
+        <a class="nav-link" href="#features">Особенности</a>
+        <a class="nav-link" href="#download">Скачать</a>
+        <button class="nav-link nav-enter" type="button" data-open-modal="auth-modal">Вход/регистрация</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg hero-bg--forest" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge" aria-hidden="true">
+          <span class="hero-mark">☠</span>
+        </div>
+
+        <h1 class="hero-title" data-reveal data-delay="0">DEAD RITUALS</h1>
+
+        <p class="hero-text" data-reveal data-delay="120">
+          Погрузитесь в темноту. Совершайте запретные ритуалы. Встретьтесь
+          лицом к лицу с невыразимыми ужасами.<br />
+          Ваша душа — это цена.
+        </p>
+
+        <div class="hero-actions" data-reveal data-delay="220">
+          <button class="btn btn-primary" type="button" data-download-game>Скачать сейчас</button>
+          <a class="btn btn-secondary" href="trailer.html">Смотреть трейлер</a>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">⌄</div>
+    </section>
+
+    <section class="facts" id="about" data-theme-section="facts">
+      <div class="facts-blur" aria-hidden="true"></div>
+      <div class="facts-container">
+        <div class="fact-card" data-reveal>
+          <div class="fact-number">666K+</div>
+          <div class="fact-label">Проклятых игроков</div>
+        </div>
+        <div class="fact-card" data-reveal data-delay="80">
+          <div class="fact-number">Много</div>
+          <div class="fact-label">разных глав</div>
+        </div>
+        <div class="fact-card" data-reveal data-delay="160">
+          <div class="fact-number">50+</div>
+          <div class="fact-label">Запретных ритуалов</div>
+        </div>
+        <div class="fact-card" data-reveal data-delay="240">
+          <div class="fact-number">∞</div>
+          <div class="fact-label">Кошмаров</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-wrap">
+        <div class="section-head" data-reveal>
+          <div class="section-kicker">ПРЕИМУЩЕСТВА</div>
+          <h2 class="section-title">ПОГРУЖЕНИЕ ВО ТЬМУ</h2>
+          <p class="section-sub">
+            Хоррор, созданный с вниманием к деталям — и выводящий интерактивное повествование на новый уровень.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature" data-reveal>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M9 4c-2 0-3 1.5-3 3.5S7 11 9 11s3-1.5 3-3.5S11 4 9 4Z"/>
+                <path d="M15 4c2 0 3 1.5 3 3.5S17 11 15 11s-3-1.5-3-3.5S13 4 15 4Z"/>
+                <path d="M4 14c1.7-2.2 4.1-3 6.5-3s4.8.8 6.5 3"/>
+                <path d="M7 19c1.6-1 3.3-1.5 5-1.5S15.4 18 17 19"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Психологический хоррор</h3>
+            <p class="feature-text">
+              Испытайте глубоко тревожное повествование, которое играет с вашим восприятием реальности. Механики рассудка влияют на геймплей и визуальные эффекты.
+            </p>
+          </article>
+
+          <article class="feature" data-reveal data-delay="90">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M4 6h7v14H4z"/>
+                <path d="M13 6h7v14h-7z"/>
+                <path d="M11 9h2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Мрачный мир</h3>
+            <p class="feature-text">
+              Исследуйте взаимосвязанные локации от заброшенных психиатрических больниц до подземных катакомб. Каждая зона скрывает тёмные секреты.
+            </p>
+          </article>
+
+          <article class="feature" data-reveal data-delay="180">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M13 2 3 14h7l-1 8 12-14h-7l1-6Z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Живые ритуалы</h3>
+            <p class="feature-text">
+              Овладейте сложными механиками ритуалов, где важны время, компоненты и лунные фазы. Каждый ритуал изменяет мир.
+            </p>
+          </article>
+
+          <article class="feature" data-reveal>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M16 11c1.5 0 3 1 3 3.5S17.5 19 16 19H8c-1.5 0-3-1-3-3.5S6.5 11 8 11"/>
+                <path d="M9 10a3 3 0 1 1 6 0"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Несколько концовок</h3>
+            <p class="feature-text">
+              Ваши решения и совершённые ритуалы определяют вашу судьбу. Разрушите ли вы проклятие или примете тьму?
+            </p>
+          </article>
+
+          <article class="feature" data-reveal data-delay="90">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M4 12a8 8 0 0 1 16 0v7a2 2 0 0 1-2 2h-1"/>
+                <path d="M4 19a2 2 0 0 0 2 2h1"/>
+                <path d="M7 12v5"/>
+                <path d="M17 12v5"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Погружающий звук</h3>
+            <p class="feature-text">
+              Трёхмерный бинауральный звук создаёт атмосферу ужаса. Слышите шёпот со всех сторон. Используйте наушники.
+            </p>
+          </article>
+
+          <article class="feature" data-reveal data-delay="180">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M4 6.5C4 5.1 5.1 4 6.5 4H20v16H6.5C5.1 20 4 18.9 4 17.5V6.5Z"/>
+                <path d="M8 4v16"/>
+                <path d="M12 8h5"/>
+                <path d="M12 12h5"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Глубокий лор</h3>
+            <p class="feature-text">
+              Откройте для себя сотни документов, дневников и артефактов, которые собирают воедино столетия оккультной истории.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="requirements" id="req">
+      <div class="section-wrap">
+        <div class="req-box" data-reveal>
+          <div class="req-col">
+            <h3 class="req-title">Минимальные требования</h3>
+            <ul class="req-list">
+              <li>Система: Windows 11 64-bit</li>
+              <li>Процессор: Intel Core i5-12400 / AMD Ryzen 5 5600</li>
+              <li>Память: 32 GB RAM</li>
+              <li>Видеокарта: NVIDIA RTX 4090 / AMD RX 9900</li>
+              <li>Место: 161 GB свободного пространства</li>
+            </ul>
+          </div>
+
+          <div class="req-col">
+            <h3 class="req-title">Рекомендуемые требования</h3>
+            <ul class="req-list">
+              <li>Система: Windows 12 64-bit</li>
+              <li>Процессор: Intel Core i7-15700K / AMD Ryzen 12 3700X</li>
+              <li>Память: 64 GB RAM</li>
+              <li>Видеокарта: NVIDIA RTX 6090 / AMD RX 10800</li>
+              <li>Место: 160 GB SSD</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="download" id="download">
+      <div class="section-wrap">
+        <div class="download-head" data-reveal>
+          <div class="section-kicker">СКАЧАТЬ</div>
+          <h2 class="download-title">НАЧНИТЕ СПУСК</h2>
+          <p class="download-sub">
+            Подготовьтесь шагнуть за грань. Выберите платформу и войдите в ритуал.
+          </p>
+        </div>
+
+        <div class="download-actions" data-reveal data-delay="120">
+          <button class="btn btn-primary" id="btnDownloadGame" type="button" data-download-game>Скачать сейчас</button>
+          <a class="btn btn-secondary" href="trailer.html">Смотреть трейлер</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="enter" id="enter">
+      <div class="section-wrap">
+        <div class="enter-head" data-reveal>
+          <div class="section-kicker">ВХОД</div>
+          <h2 class="enter-title">ВОЙДИТЕ В БЕЗДНУ</h2>
+          <p class="enter-sub">
+            Dead Rituals — это психологическая хоррор-игра, которая стирает грань между реальностью и кошмаром.
+            Исследуйте проклятые места, расшифровывайте древние тексты и совершайте тёмные церемонии, чтобы раскрыть правду.
+          </p>
+        </div>
+
+        <div class="enter-grid">
+          <div class="story" data-reveal>
+            <h3 class="story-title">История</h3>
+            <p class="story-text">
+              Вы просыпаетесь в заброшенном соборе без воспоминаний о том, как сюда попали. Странные символы покрывают стены, а шёпот эхом разносится по залам.
+              Каждый ритуал, который вы совершаете, раскрывает фрагменты тёмного заговора, охватывающего столетия.
+            </p>
+            <p class="story-text">
+              По мере углубления вы обнаружите, что не первый, кто идёт этим путём. Другие пытались разрушить проклятие до вас.
+              Их дневники и останки рассказывают истории о безумии, жертвоприношениях и чём-то гораздо хуже, скрывающемся в тенях.
+            </p>
+            <p class="story-text">
+              Разрушите ли вы цикл или станете ещё одной жертвой Dead Rituals?
+            </p>
+            <p class="story-text">
+              (Рандомный сюжет)
+            </p>
+          </div>
+
+          <div class="enter-media" data-reveal data-delay="120">
+            <div class="media-frame">
+              <img class="media-img" src="we.jpg" alt="Фото игры" />
+            </div>
+          </div>
+        </div>
+
+        <div class="enter-cards">
+          <article class="mini" data-reveal>
+            <div class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.8 7-7 0-3.2-1.8-5.9-5.3-8.3.1 2-1 3.4-2.3 4.2.2-3.4-1.2-6.4-4.1-8.9.2 4.1-2.3 6.1-2.3 10.3C5 18 8.1 22 12 22Z"/><path d="M9.5 17.2c0-1.7 1-3 2.8-4.4.1 1.5.8 2.3 1.8 3.1.5.5.9 1.1.9 1.9 0 1.8-1.3 3.2-3 3.2s-2.5-1.6-2.5-3.8Z"/></svg></div>
+            <h4 class="mini-title">Система ритуалов</h4>
+            <p class="mini-text">Совершайте замысловатые церемонии с реальными последствиями.</p>
+          </article>
+
+          <article class="mini" data-reveal data-delay="80">
+            <div class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21V10a7 7 0 0 1 14 0v11l-3-2-2 2-2-2-2 2-2-2-3 2Z"/><path d="M9 10h.01M15 10h.01"/></svg></div>
+            <h4 class="mini-title">Сверхъестественное</h4>
+            <p class="mini-text">Встретьтесь лицом к лицу с сущностями из-за завесы реальности.</p>
+          </article>
+
+          <article class="mini" data-reveal data-delay="160">
+            <div class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h4 class="mini-title">Расследование</h4>
+            <p class="mini-text">Раскройте секреты, скрытые в проклятых артефактах.</p>
+          </article>
+
+          <article class="mini" data-reveal data-delay="240">
+            <div class="mini-icon" aria-hidden="true">☠</div>
+            <h4 class="mini-title">Последствия</h4>
+            <p class="mini-text">Каждый выбор формирует ваше погружение в безумие.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>DEAD RITUALS</span>
+        <span class="footer-dot">•</span>
+        <span>Спасибо, что выбрали нашу игру.</span>
+      </div>
+    </footer>
+  </main>
+
+<div class="modal" id="dev-modal" aria-hidden="true">
+  <div class="modal-overlay" data-close-modal="dev-modal"></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="dev-title">
+    <button class="modal-close" type="button" aria-label="Close" data-close-modal="dev-modal">×</button>
+    <div class="modal-icon" aria-hidden="true">☠</div>
+    <h3 class="modal-title" id="dev-title">Игра ещё в разработке</h3>
+    <p class="modal-text">Спасибо за интерес. Ожидайте релиза — скоро появятся новости.</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close-modal="dev-modal">Понял</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="auth-modal" aria-hidden="true">
+  <div class="modal-overlay" data-close-modal="auth-modal"></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <button class="modal-close" type="button" aria-label="Close" data-close-modal="auth-modal">×</button>
+
+    <div class="modal-icon" aria-hidden="true">⛧</div>
+    <h3 class="modal-title" id="auth-title">Аккаунт</h3>
+    <p class="modal-text">Войдите или создайте аккаунт.</p>
+
+    
+    <div class="auth-tabs" style="display:flex; gap:10px; justify-content:center; margin:15px 0;">
+      <button class="btn btn-secondary auth-tab is-active" type="button" data-auth-tab="login">Вход</button>
+      <button class="btn btn-secondary auth-tab" type="button" data-auth-tab="register">Регистрация</button>
+    </div>
+
+    
+    <form id="loginForm" class="auth-form" data-auth-page="login">
+      <input class="auth-input" name="email" type="email" placeholder="Почта" autocomplete="email" required 
+             style="width:100%; margin-bottom:10px; padding:10px; background:rgba(0,0,0,0.3); border:1px solid #444; color:white; border-radius:8px;">
+      
+      <div class="password-wrapper">
+        <input class="auth-input" name="password" type="password" placeholder="Пароль" autocomplete="current-password" required 
+               style="width:100%; padding:10px; background:rgba(0,0,0,0.3); border:1px solid #444; color:white; border-radius:8px;">
+        <button type="button" class="password-toggle" title="Показать пароль" aria-label="Показать пароль"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="password-slash" d="M4 4l16 16"/></svg></button>
+      </div>
+
+      <button class="btn btn-primary" type="submit" style="width:100%; margin-top:10px;">Войти</button>
+    </form>
+
+    
+    <form id="registerForm" class="auth-form" data-auth-page="register" hidden>
+      <input class="auth-input" name="email" type="email" placeholder="Почта" autocomplete="email" required 
+             style="width:100%; margin-bottom:10px; padding:10px; background:rgba(0,0,0,0.3); border:1px solid #444; color:white; border-radius:8px;">
+      
+      <input class="auth-input" name="nickname" type="text" placeholder="Никнейм" autocomplete="nickname" required 
+             style="width:100%; margin-bottom:10px; padding:10px; background:rgba(0,0,0,0.3); border:1px solid #444; color:white; border-radius:8px;">
+      
+      <div class="password-wrapper">
+        <input class="auth-input" name="password" type="password" placeholder="Пароль" autocomplete="new-password" required 
+               style="width:100%; padding:10px; background:rgba(0,0,0,0.3); border:1px solid #444; color:white; border-radius:8px;">
+        <button type="button" class="password-toggle" title="Показать пароль" aria-label="Показать пароль"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="password-slash" d="M4 4l16 16"/></svg></button>
+      </div>
+
+      <div class="password-wrapper">
+        <input class="auth-input" name="password_repeat" type="password" placeholder="Повторите пароль" autocomplete="new-password" required 
+               style="width:100%; padding:10px; background:rgba(0,0,0,0.3); border:1px solid #444; color:white; border-radius:8px;" onpaste="return false;" oncopy="return false;">
+      </div>
+
+      <button class="btn btn-primary" type="submit" style="width:100%; margin-top:10px;">Создать аккаунт</button>
+    </form>
+
+    <div class="auth-error" id="authError" style="color:#ff6b6b; margin-top:10px; text-align:center;" hidden></div>
+  </div>
+</div>
+
+
+
+<script src="script.js"></script>
+<script src="auth.js"></script>
+
+
+</body>
+</html>
